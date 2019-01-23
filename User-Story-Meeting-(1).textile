@@ -1,0 +1,55 @@
+
+**Location:** Webster Library, Concordia University 2nd floor
+**Date:** Janurary, 23, 2019
+**Time:** 10:30 am - 12:00 am
+*Involved:* Dong, Koti, Sourabh, Kasra, Jake, Charan, Ali
+
+<h1>AGENDA ITEM</h1>
+* To discuss core user stories
+* To break down user stories into individual task
+* Talk about how to use github
+
+<h1> RESULT OF THE MEETING </h2>
+<h3> Core User Stories and their Subtasks </h3>
+1. Register and Login
+   * Create a register front end page
+   * Create a login front end page
+   * Backend implementation for secure login
+   * Backend implementation for registration
+
+2. Posting a tweet
+   * nested
+
+3. Liking a tweet
+   * Create a like button to "like" the tweet
+   * Backend implementation of "like" counter
+
+4. Following a user
+   * A button to follow the user
+
+5. Finding another user
+   * Create a front end search bar
+   * Backend implementation of search based on search keywords
+
+<h3> Discussed Structure of Our Github Repositories For Sprint 1 </h3>
+* 5 user stories will be created as an issue with a reference and label it as "user story"
+* We will assign 2 members per issue. The 2 members will create further issues for the subtasks of the user story, referencing it back to the original user story. This will also be labelled as "subtask"
+* We will then have another meeting assigning priority value of the task and assigned them based on experience or interests
+
+<h3> Briefly discussed application stacks </h3>
+***
+
+* Database: MySQL
+* Server side language: PHP
+* Front end langauge: Javascript, HTML, CSS
+
+<h1> For Next Meeting </h1>
+**Location:** Webster Library, Concordia University 2nd floor
+**Date:** Janurary, 25, 2019 (10:00 am - 11:00 am)
+**Goal:** 
+* Dong Jae, Jake, Sourabh and Samuel will figure out how to create issues using best practices and how to reference issues. We will demonstrate to rest of the group on Friday so we can start creating issues.
+* Dong Jae and Sourabh will create a working environment of 
+
+
+
+
