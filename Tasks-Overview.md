@@ -1,0 +1,14 @@
+<h1> For Janurary, 26, 2019 </h1>
+
+<h3> Everyone do a pull request (message DJ, Saroubh or Sam on slack if you need help) </h3>
+
+* Make meaningful commit message
+* For each pull request assign a reviewer
+* The reviewer will receive your request and made a meaningful reviews
+* If reviewer disagrees with your changes, it will be rejected and sent back to you
+
+<h3> Everyone check your assigned user stories and start breaking down into different tasks </h3>
+
+* Make meaningful comments
+* Work on it with your assignee
+
