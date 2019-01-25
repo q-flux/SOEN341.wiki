@@ -1,6 +1,7 @@
 <h1> For Janurary, 26, 2019 </h1>
 
 <h3> Everyone do a pull request (message DJ, Saroubh or Sam on slack if you need help) </h3>
+
 * Update the read.me file where "Initial work" with your github username and email
 * Make meaningful commit message
 * For each pull request assign a reviewer
