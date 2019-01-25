@@ -12,7 +12,7 @@
 * Make meaningful comments
 * Work on it with your assignee
 
-<h1> For Janurary, 30, 2019 </h1>
+<h1> For Janurary, 28, 2019 </h1>
 
 <h3> Everyone set up a working environment for laravel </h3>
 
