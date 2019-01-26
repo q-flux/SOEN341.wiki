@@ -13,6 +13,7 @@
 
 * Make meaningful comments
 * Work on it with your assignee
+   - For example, check out what Sourabh and Koti Charan did (https://github.com/djaekim/SOEN341/issues/6)
 
 <h3> Everyone update the github user and email in readme file </h3>
 
