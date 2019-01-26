@@ -4,6 +4,8 @@
 
 * Update the read.me file where "Initial work" with your github username and email
 * Make meaningful commit message
+* When you commit please issue your commit with #25, referencing this issue
+* For example **git commit -m "message #25"**
 * For each pull request assign a reviewer
 * The reviewer will receive your request and made a meaningful reviews
 * If reviewer disagrees with your changes, it will be rejected and sent back to you
@@ -15,10 +17,6 @@
 * Work on it with your assignee
    - For example, check out what Sourabh and Charan did (https://github.com/djaekim/SOEN341/issues/6)
 
-<h3> Everyone update the github user and email in readme file </h3>
-
-* When you commit please issue your commit with #25, referencing this issue
-* For example **git commit -m "message #25"**
 
 <h1> For Janurary, 28, 2019 </h1>
 
