@@ -7,6 +7,7 @@
 * For each pull request assign a reviewer
 * The reviewer will receive your request and made a meaningful reviews
 * If reviewer disagrees with your changes, it will be rejected and sent back to you
+* For better understanding of forking and pull request read this file (https://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project)
 
 <h3> Everyone check your assigned user stories and start breaking down into different tasks </h3>
 
