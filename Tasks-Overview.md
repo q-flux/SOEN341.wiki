@@ -13,6 +13,11 @@
 * Make meaningful comments
 * Work on it with your assignee
 
+<h3> Everyone update the github user and email in readme file </h3>
+
+* When you commit please issue your commit with #25, referencing this issue
+* For example **git commit -m "message #25"**
+
 <h1> For Janurary, 28, 2019 </h1>
 
 <h3> Everyone set up a working environment for laravel </h3>
