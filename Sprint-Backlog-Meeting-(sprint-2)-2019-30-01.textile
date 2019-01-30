@@ -1,0 +1,15 @@
+
+**Location:** Webster Library, Concordia University 2nd floor
+**Date:** Janurary, 30, 2019
+**Time:** 10:30 am - 12:00 am
+*Involved:* Everyone
+
+<h1> Summary </h1>
+
+
+*  refactored our "user stories":https://github.com/djaekim/SOEN341/issues for delivery in Sprint 2, such that we are guaranteed to have a working product.
+   - We chose user register/login, user posting a tweet, user search another user for sprint 2 and assigned developers
+   - We decided that we should all work on each user stories separately and then integrate them later
+* We discussed best practice of "code review process":https://github.com/djaekim/SOEN341/issues/10
+
+
