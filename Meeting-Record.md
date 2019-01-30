@@ -3,4 +3,4 @@
 * Janurary, 23, 2019 - 
 https://github.com/djaekim/SOEN341/wiki/User-Story-Meeting
 * Janurary, 25, 2019 - https://github.com/djaekim/SOEN341/wiki/Backlog-Refinement-Meeting-(sprint-1)-2019-01-25
-* Janurary, 30, 2019 
+* Janurary, 30, 2019 - https://github.com/djaekim/SOEN341/issues/10
