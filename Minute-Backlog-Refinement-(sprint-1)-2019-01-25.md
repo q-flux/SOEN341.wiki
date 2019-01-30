@@ -1,10 +1,14 @@
 
 **Location:** Webster Library, Concordia University 2nd floor
+
 **Date:** Janurary, 25, 2019
+
 **Time:** 10:30 am - 12:00 am
+
 *Involved:* Dong, Koti, Sourabh, Kasra, Jake, Charan, Ali, Samuel, Saroubh
 
 <h1>AGENDA ITEM</h1>
+
 * Confirmed technology
 * Refactor our user stories
 * Practice Github 
