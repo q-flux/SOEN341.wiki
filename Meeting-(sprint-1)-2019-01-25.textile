@@ -6,7 +6,6 @@
 
 <h1>AGENDA ITEM</h1>
 * Confirmed technology
-* Refactor our user stories
 * Practice Github 
 
 <h1> RESULT OF THE MEETING </h1>
