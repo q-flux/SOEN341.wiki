@@ -5,7 +5,7 @@
 
 **Time:** 10:30 am - 12:00 am
 
-*Involved:* Dong, Koti, Sourabh, Kasra, Jake, Charan, Ali, Samuel, Saroubh
+**Involved:** Dong, Koti, Sourabh, Kasra, Jake, Charan, Ali, Samuel, Saroubh
 
 <h1>AGENDA ITEM</h1>
 
