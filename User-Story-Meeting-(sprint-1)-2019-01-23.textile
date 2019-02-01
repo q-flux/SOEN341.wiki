@@ -50,7 +50,7 @@
 **Date:** Janurary, 25, 2019 (10:00 am - 11:00 am)
 **Goal:** 
 * Dong Jae, Jake, Sourabh and Samuel will figure out how to create issues using best practices and how to reference issues. We will demonstrate to rest of the group on Friday so we can start creating issues.
-* Dong Jae and Sourabh will create a working environment of 
+* Dong Jae and Sourabh will create a working environment of Laravel
 
 
 
